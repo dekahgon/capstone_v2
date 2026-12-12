@@ -1,0 +1,44 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"2. Sources and Notes\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16056320
+      }
+    },
+    {
+      "query": "path:\"1. Daily Notes\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4432377
+      }
+    },
+    {
+      "query": "path:\"4. Conversations\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14697205
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1.7,
+  "nodeSizeMultiplier": 1.86689236111111,
+  "lineSizeMultiplier": 2.9347265625,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.6836015131942565,
+  "close": true
+}

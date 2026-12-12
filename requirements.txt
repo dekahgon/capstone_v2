@@ -1,0 +1,16 @@
+# Python packages used in "cs part/2 coding"
+geobr
+osmnx
+networkx
+pandas
+geopandas
+numpy
+scipy
+pyproj
+shapely
+folium
+mapclassify
+matplotlib
+python-dotenv
+duckdb<2        # geobr breaks with DuckDB 2.x
+ipykernel
